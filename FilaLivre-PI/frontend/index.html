@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FilaLivre • RU sem filas</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>FilaLivre</h1>
+    <p>MVP do Projeto Integrador — Agende sua retirada no RU</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Nova Reserva</h2>
+      <form id="reserveForm">
+        <label>Seu nome
+          <input type="text" id="name" placeholder="Seu nome" required />
+        </label>
+
+        <label>Prato
+          <select id="menu" required></select>
+        </label>
+
+        <label>Janela de retirada
+          <select id="slot" required></select>
+        </label>
+
+        <button type="submit">Reservar</button>
+      </form>
+      <div id="result" class="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>Status do Sistema</h2>
+      <div id="health">Verificando...</div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 FilaLivre – MVP acadêmico</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
